@@ -1,0 +1,175 @@
+Topics Done (Secondary school).
+
+    Jss 1
+1. Introduction to 
+Python.
+2. Your First Program 
+(print statement).
+3. What are Variables?
+4. Basic Data Types (str, 
+int).
+5. input() and print() 
+functions
+
+
+DIGITAL LITERACY 
+Importance of Digital Literacy
+Examples of Digital Skills
+
+
+PRESENTATION SOFTWARE (INTRODUCTION)
+Meaning of Presentation Software
+Examples of Presentation Software 
+Meaning of Slides
+Creating a Simple Presentation
+Adding Text
+Adding Images
+
+
+     JSS 2
+
+INTRODUCTION TO ALGORITHMS
+Meaning of Algorithm
+Characteristics of an Algorithm
+Steps in Problem Solving
+Simple Examples of Algorithms
+
+FLOWCHARTS
+Importance of Flowcharts
+Common Flowchart Symbols
+Drawing Simple Flowcharts
+
+INTRODUCTION TO PROGRAMMING
+Meaning of Programming
+Block-Based Programming
+PictoBlox Programming Environment
+Features of PictoBlox
+Advantages of Block-Based Programming
+
+PROGRAMMING BASICS
+Variables
+Uses of Variables
+Input
+Output
+Simple Operations in Block-Based Programming
+
+
+    JSS 3
+
+Computer Hardware (Internal Components)
+Components and Functions
+Importance of Internal Computer Hardware
+
+
+Computer Hardware (Peripheral Devices)
+Types of Peripheral Devices
+Importance of Peripheral Devices
+
+1. Introduction to UI/UX.
+2. Elements of UI Design.
+3. Characteristics and 
+examples of UI/UX
+
+
+Computer Maintenance
+Areas of Maintenance
+Importance of Computer Maintenance
+
+Basic Troubleshooting
+Common Problems
+Solutions
+
+
+     SSS1
+
+ Computer Networks
+Types of Networks
+Components of a Network
+Importance of Computer Networks
+
+1. Identifying the 
+fundamentals of 
+HTML
+2. Basic structure of 
+HTML.
+3. Editors.
+3. Elements and 
+attributes
+
+Internet Technologies
+Internet Services
+Uses of Internet Technologies
+
+Email & Online Communication
+Email Etiquette
+Importance of Email & Online Communication
+
+Digital Storage & Cloud Computing
+Examples of data stored digitally
+Types of Digital Storage
+Cloud Storage (Online Storage)
+Meaning of Cloud Computing
+Advantages of Cloud Computing
+Meaning of Data Backup
+Types of Data Backup
+Importance of Data Backup
+Comparison Table
+Real-Life Examples
+
+
+
+       SSS 2
+
+COMPUTER PROGRAMMING I
+Introduction to Algorithms and Flowcharts
+Characteristics of an Algorithm
+Examples of Algorithms
+Flowcharts
+Common Flowchart Symbols
+Importance of Flowcharts
+
+COMPUTER PROGRAMMING II
+Introduction to Python and JavaScript
+Uses of Python
+Features of Python
+JavaScript
+Uses of JavaScript
+Some differences between Python and JavaScript
+
+PROGRAMMING BASICS
+Variables
+Data Types
+Operators
+Types of Operators
+
+
+       SSS 3
+Digital Storage & Cloud Computing
+Examples of data stored digitally
+Types of Digital Storage
+Cloud Storage (Online Storage)
+Meaning of Cloud Computing
+Advantages of Cloud Computing
+Meaning of Data Backup
+Types of Data Backup
+Importance of Data Backup
+Comparison Table
+Real-Life Examples
+
+ADVANCED WEB DESIGN
+JavaScript Interactivity
+Responsive Design
+
+DIGITAL PROJECT MANAGEMENT
+Project Management Tools
+Examples of Tools
+
+EMERGING TECHNOLOGIES III
+Quantum Computing
+Nanotechnology
+Additional Emerging Technologies
+
+CorelDRAW objects
+Shapes and tools
+Conversion to curves
+Working with shape and colours
